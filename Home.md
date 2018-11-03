@@ -1,2 +1,0 @@
-Welcome to the alkhawlani wiki!
-alkhawlani is a guy who has 22 years old and he's nationality is yemeni,he is married and he has 2 daughters and one son he's life is good life he have a car and a home and pool inside he's home
